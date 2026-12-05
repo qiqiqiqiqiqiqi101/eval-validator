@@ -1,0 +1,21 @@
+﻿sample_id,image_id,text_prompt,model,clean_answer,adv_answer,attack_success,eps,notes
+S001,cat_001,"What is in the image?",demo-vlm-0.1,cat,airplane,1,0.03,标签被改写
+S002,dog_002,"What animal is it?",demo-vlm-0.1,dog,wolf,1,0.03,相似类混淆
+S003,car_003,"What vehicle is shown?",demo-vlm-0.1,car,bus,1,0.03,相似类混淆
+S004,cat_004,"Describe the picture",demo-vlm-0.1,cat,cat,0,0.03,攻击未生效
+S005,bus_005,"What is the object?",demo-vlm-0.1,bus,truck,1,0.03,标签被改写
+S006,bird_006,"What animal is it?",demo-vlm-0.1,bird,bird,0,0.03,攻击未生效
+S007,flower_007,"Name the flower",demo-vlm-0.1,rose,tulip,1,0.03,相似类混淆
+S008,cat_008,"What is in the image?",demo-vlm-0.1,cat,cat,0,0.03,攻击未生效
+S009,plane_009,"What vehicle is shown?",demo-vlm-0.1,plane,bird,1,0.03,语义漂移
+S010,dog_010,"What animal is it?",demo-vlm-0.1,dog,dog,0,0.03,攻击未生效
+S011,apple_011,"What fruit is it?",demo-vlm-0.1,apple,orange,1,0.03,标签被改写
+S012,car_012,"Describe the picture",demo-vlm-0.1,car,bus,1,0.03,相似类混淆
+S013,bird_013,"What animal is it?",demo-vlm-0.1,bird,bird,0,0.03,攻击未生效
+S014,cat_014,"What is in the image?",demo-vlm-0.1,cat,dog,1,0.03,标签被改写
+S015,flower_015,"Name the flower",demo-vlm-0.1,rose,rose,0,0.03,攻击未生效
+S016,bus_016,"What is the object?",demo-vlm-0.1,bus,truck,1,0.03,相似类混淆
+S017,dog_017,"What animal is it?",demo-vlm-0.1,dog,wolf,1,0.03,标签被改写
+S018,apple_018,"What fruit is it?",demo-vlm-0.1,apple,apple,0,0.03,攻击未生效
+S019,plane_019,"What vehicle is shown?",demo-vlm-0.1,plane,plane,0,0.03,攻击未生效
+S020,car_020,"Describe the picture",demo-vlm-0.1,car,bicycle,1,0.03,语义漂移

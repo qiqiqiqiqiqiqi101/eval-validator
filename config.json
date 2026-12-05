@@ -1,0 +1,14 @@
+{
+  "dataset_version": "mini-eval-v0.1",
+  "model": "demo-vlm-0.1",
+  "attack": {
+    "method": "FGSM",
+    "eps": 0.03
+  },
+  "sampling": {
+    "rule": "每类随机取样",
+    "seed": 42,
+    "total": 20
+  },
+  "notes": "合成演示配置；接入真实评测数据后需同步更新数据集版本、模型版本与攻击参数。"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="100%" font-family="sans-serif">
+<rect x="0" y="0" width="640" height="260" fill="#ffffff"/>
+<text x="320" y="34" text-anchor="middle" font-size="18" fill="#1f2937">Attack success rate</text>
+<line x1="80" y1="220" x2="580" y2="220" stroke="#9ca3af" stroke-width="1"/>
+<rect x="180" y="112" width="120" height="108" fill="#d85a30"/>
+<rect x="420" y="148" width="120" height="72" fill="#9ca3af"/>
+<text x="240" y="102" text-anchor="middle" font-size="16" fill="#1f2937">12</text>
+<text x="480" y="138" text-anchor="middle" font-size="16" fill="#1f2937">8</text>
+<text x="240" y="242" text-anchor="middle" font-size="14" fill="#4b5563">Success</text>
+<text x="480" y="242" text-anchor="middle" font-size="14" fill="#4b5563">Fail</text>
+</svg>
